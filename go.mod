@@ -5,12 +5,12 @@ go 1.25.0
 toolchain go1.25.5
 
 require (
-	github.com/aws/aws-sdk-go-v2 v1.51.4
+	github.com/aws/aws-sdk-go-v2 v1.51.5
 	github.com/aws/aws-sdk-go-v2/config v1.34.5
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.358.2
 	github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2 v1.68.5
 	github.com/aws/aws-sdk-go-v2/service/iam v1.72.5
-	github.com/aws/aws-sdk-go-v2/service/rds v1.139.4
+	github.com/aws/aws-sdk-go-v2/service/rds v1.139.5
 	github.com/aws/smithy-go v1.33.1
 	github.com/cantara/bragi v0.8.0
 	github.com/gin-contrib/cors v1.7.7
@@ -21,12 +21,12 @@ require (
 require (
 	github.com/aws/aws-sdk-go-v2/credentials v1.22.5 // indirect
 	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.19 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.22 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.22 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.23 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.23 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/ini v1.8.6 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.22 // indirect
 	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.34 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.22 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.23 // indirect
 	github.com/aws/aws-sdk-go-v2/service/signin v1.16.5 // indirect
 	github.com/aws/aws-sdk-go-v2/service/sso v1.41.5 // indirect
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.5 // indirect
